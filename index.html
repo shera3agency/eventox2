@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض سعر: إنشاء موقع إلكتروني احترافي - Eventox</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --turquoise: #40E0D0;
+            --sea-blue: #006994;
+            --dark-deep: #011627;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #004d4d 0%, #001a33 100%);
+            color: #E0E1DD;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-5px);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(64, 224, 208, 0.4); }
+            50% { box-shadow: 0 0 25px rgba(64, 224, 208, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(64, 224, 208, 0.4); }
+        }
+        @keyframes square-pulse {
+            0% { transform: scale(1); border-color: var(--turquoise); }
+            50% { transform: scale(1.05); border-color: #fff; }
+            100% { transform: scale(1); border-color: var(--turquoise); }
+        }
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 75px;
+            height: 75px;
+            z-index: 1000;
+            cursor: pointer;
+            animation: float 4s ease-in-out infinite, glow 3s infinite;
+            border-radius: 15px;
+            border: 2px solid var(--turquoise);
+            overflow: hidden;
+            background: #000;
+        }
+        .logo-square {
+            width: 110px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 15px;
+            animation: square-pulse 4s ease-in-out infinite;
+            border: 3px solid var(--turquoise);
+        }
+        .contact-btn {
+            background: #25D366;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        .contact-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+        .section-title {
+            color: var(--turquoise);
+            border-right: 5px solid #FF9F1C;
+            padding-right: 15px;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+        .list-item::before {
+            content: "•";
+            color: var(--turquoise);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-right: -1em;
+        }
+        .price-container {
+            background: rgba(64, 224, 208, 0.1);
+            border: 2px dashed var(--turquoise);
+            padding: 25px;
+            border-radius: 1.5rem;
+            display: inline-block;
+        }
+        .step-number {
+            background: var(--turquoise);
+            color: var(--dark-deep);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body class="antialiased pb-10">
+
+    <!-- Floating Animated Watermark -->
+    <a href="https://shera3agency.com/" target="_blank" class="watermark" title="زيارة وكالة شراع">
+        <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo" class="w-full h-full object-cover">
+    </a>
+
+    <header class="py-16 px-6 text-center">
+        <div class="flex justify-center mb-8">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo" class="logo-square shadow-2xl">
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">عرض سعر <span class="text-[#40E0D0]">(Quotation)</span></h1>
+        <div class="flex flex-wrap justify-center gap-4 text-gray-200 font-semibold">
+            <div class="bg-white/5 px-6 py-3 rounded-2xl border border-white/10 backdrop-blur-md">
+                مقدم من: <span class="text-[#40E0D0]">شركة شراع للتسويق الإلكتروني وتطوير المواقع</span>
+            </div>
+            <div class="bg-white/5 px-6 py-3 rounded-2xl border border-white/10 backdrop-blur-md">
+                مقدم إلى: <span class="text-[#40E0D0]">شركة Eventox</span>
+            </div>
+        </div>
+        <div class="mt-6 flex flex-wrap justify-center gap-6 text-sm text-gray-400 font-medium">
+            <p>نوع الخدمة: إنشاء موقع إلكتروني احترافي (Corporate Website)</p>
+            <p>تاريخ العرض: 6 أبريل 2026</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- المقدمة -->
+        <section class="glass-card p-8 md:p-12 border-r-4 border-[#40E0D0]">
+            <h2 class="text-3xl font-bold section-title">مقدمة</h2>
+            <p class="text-gray-200 leading-relaxed text-xl">
+                يسعد شركة شراع أن تتقدم لشركتكم الموقرة <span class="text-[#40E0D0] font-bold">Eventox</span> بعرض سعر لإنشاء موقع إلكتروني احترافي يعكس هوية الشركة بشكل مميز، ويساهم في عرض الخدمات بطريقة منظمة وجذابة، بما يعزز الثقة لدى العملاء ويساعد على زيادة فرص التعاقد والشراكات. سيتم تطوير الموقع باستخدام منصة <span class="text-[#40E0D0] font-bold">WordPress</span> وفق أحدث معايير التصميم وتجربة المستخدم (UI/UX)، مع التركيز على سرعة التصفح، سهولة الاستخدام، وإظهار العلامة التجارية بصورة احترافية.
+            </p>
+        </section>
+
+        <!-- نطاق العمل -->
+        <section>
+            <h2 class="text-3xl font-bold section-title">🚀 نطاق العمل (Scope of Work)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">01</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">إعداد الموقع الإلكتروني</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">تثبيت وإعداد نظام WordPress</li>
+                        <li class="list-item">ضبط الإعدادات العامة للموقع</li>
+                        <li class="list-item">إعداد الصفحات الرئيسية والهيكل العام</li>
+                        <li class="list-item">تهيئة اللغة (العربية/الإنجليزية حسب الطلب)</li>
+                        <li class="list-item">إنشاء Footer وروابط التواصل</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">02</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">تصميم (UI/UX)</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">تصميم احترافي متوافق مع هوية الشركة</li>
+                        <li class="list-item">تخصيص الألوان والخطوط (Branding)</li>
+                        <li class="list-item">تصميم متجاوب (Mobile – Tablet – Desktop)</li>
+                        <li class="list-item">مراعاة سهولة التصفح وتقليل معدل الارتداد</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">03</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">إنشاء الصفحات الأساسية</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">الصفحة الرئيسية، من نحن، خدماتنا</li>
+                        <li class="list-item">تفاصيل الخدمة، تواصل معنا</li>
+                        <li class="list-item">الأسئلة الشائعة، سياسة الخصوصية</li>
+                        <li class="list-item">الشروط والأحكام (إن وجدت)</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">04</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">إضافة المحتوى وتنسيقه</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">إضافة محتوى مبدئي حتى 7 صفحات</li>
+                        <li class="list-item">تنسيق النصوص والعناوين باحترافية</li>
+                        <li class="list-item">إدراج الصور وتحسين ترتيب الأقسام</li>
+                        <li class="list-item">إضافة Call To Action لزيادة التواصل</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">05</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">نموذج تواصل احترافي</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">تصميم نموذج تواصل سهل الاستخدام</li>
+                        <li class="list-item">ربط النموذج بالبريد الإلكتروني للشركة</li>
+                        <li class="list-item">إعداد الحقول واختبار وصول الرسائل</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">06</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">تحسين الأداء</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">تحسين سرعة الموقع بشكل مبدئي</li>
+                        <li class="list-item">تنظيم هيكل الموقع لسهولة الاستخدام</li>
+                        <li class="list-item">تحسين تجربة التصفح والتنقل</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">07</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">تهيئة محركات البحث (SEO)</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">ضبط عناوين الصفحات (Meta Titles)</li>
+                        <li class="list-item">ضبط وصف الصفحات (Meta Descriptions)</li>
+                        <li class="list-item">إعداد روابط صديقة لمحركات البحث</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">08</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">الأمان والنسخ الاحتياطي</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">إعداد إضافات الحماية والنسخ الاحتياطي</li>
+                        <li class="list-item">تأمين النماذج ضد الرسائل المزعجة</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">09</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">الاختبار قبل التسليم</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">اختبار الموقع على مختلف الأجهزة المتنوعة</li>
+                        <li class="list-item">مراجعة الروابط وسرعة التصفح</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 border-b-2 border-[#40E0D0]">
+                    <div class="step-number">10</div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">التسليم والتدريب</h3>
+                    <ul class="text-gray-300 space-y-2 text-sm">
+                        <li class="list-item">تسليم الموقع وشرح التحكم بالمحتوى</li>
+                        <li class="list-item">تدريب مبسط على لوحة التحكم</li>
+                        <li class="list-item">دعم فني لمدة 7 أيام بعد التسليم</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- المتطلبات والملاحظات -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <section class="glass-card p-8">
+                <h2 class="text-2xl font-bold section-title">📥 المتطلبات من العميل</h2>
+                <ul class="text-gray-300 space-y-3">
+                    <li class="list-item">اللوجو الخاص بالشركة (High Resolution)</li>
+                    <li class="list-item">نصوص المحتوى وصور الخدمات</li>
+                    <li class="list-item">بيانات التواصل والصفحات المطلوبة</li>
+                </ul>
+            </section>
+
+            <section class="glass-card p-8">
+                <h2 class="text-2xl font-bold section-title">⚠️ ملاحظات هامة</h2>
+                <ul class="text-gray-300 space-y-3 text-sm">
+                    <li class="list-item">لا يشمل العرض تكلفة الدومين أو الاستضافة</li>
+                    <li class="list-item">لا يشمل شراء قوالب أو إضافات مدفوعة</li>
+                    <li class="list-item">يمكن إضافة صفحات أو خصائص مستقبلاً</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- التكلفة والمدة -->
+        <div class="flex flex-wrap justify-center gap-8 items-stretch">
+            <div class="glass-card p-8 flex-1 min-w-[300px] text-center border-l-4 border-[#FF9F1C]">
+                <h3 class="text-2xl font-bold mb-4">⏳ مدة التنفيذ</h3>
+                <p class="text-4xl font-black text-white">7 - 10</p>
+                <p class="text-xl text-[#40E0D0] font-bold">أيام عمل</p>
+            </div>
+            
+            <div class="glass-card p-8 flex-1 min-w-[300px] text-center border-l-4 border-[#40E0D0]">
+                <h3 class="text-2xl font-bold mb-4">💰 تكلفة الخدمة</h3>
+                <div class="price-container">
+                    <span class="text-5xl font-black text-[#40E0D0]">800</span>
+                    <span class="text-xl text-white mr-2">ريال سعودي</span>
+                </div>
+                <p class="mt-4 text-gray-400">(ثمانمائة ريال سعودي فقط)</p>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <section class="glass-card p-12 text-center bg-white/10 border-2 border-[#40E0D0] relative">
+            <h2 class="text-3xl font-bold mb-6 text-[#FF9F1C]">نحن جاهزون لبناء حضوركم الرقمي!</h2>
+            <p class="text-xl leading-relaxed max-w-3xl mx-auto mb-10">
+                فريق وكالة شراع متحمس للعمل معكم على مشروع <span class="text-[#40E0D0] font-bold">Eventox</span> وتقديم أفضل تجربة ويب ممكنة.
+            </p>
+            <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" class="contact-btn">
+                <span>تواصل معنا لاعتماد هذا العرض</span>
+                <span class="text-2xl">💬</span>
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 py-16 px-6 glass-card rounded-none border-x-0 border-b-0 text-center relative">
+        <div class="flex justify-center mb-8">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo" class="logo-square h-28 w-28">
+        </div>
+        <p class="text-gray-300 font-bold text-lg mb-4">جميع الحقوق محفوظة لدى <span class="text-[#40E0D0]">shera3 agency</span></p>
+        <div class="text-xs text-gray-500 uppercase tracking-[0.2em]">Shera3 Agency • Digital Marketing & Web Development • 2026</div>
+    </footer>
+
+</body>
+</html>
